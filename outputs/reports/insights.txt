@@ -1,0 +1,5 @@
+Cluster 0 shows regular low-volume purchases, typically occurring in the afternoon (around hour 12). Compared to overall data, this cluster has low quantity and low price transactions. This is the most common customer behavior.
+Cluster 1 shows bulk budget purchases, typically occurring in the morning (around hour 9). Compared to overall data, this cluster has high quantity and low price transactions. This cluster has the highest purchase volume.
+Cluster 2 shows bulk budget purchases, typically occurring in the afternoon (around hour 12). Compared to overall data, this cluster has high quantity and low price transactions.
+Cluster 3 shows bulk budget purchases, typically occurring in the afternoon (around hour 12). Compared to overall data, this cluster has high quantity and low price transactions.
+Cluster 4 shows premium selective purchases, typically occurring in the afternoon (around hour 13). Compared to overall data, this cluster has low quantity and high price transactions. This cluster contains the highest priced transactions.
